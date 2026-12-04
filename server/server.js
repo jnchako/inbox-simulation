@@ -1,11 +1,28 @@
 
 const express = require("express");
+const path = require("path");
+
+const clientRoutes = require("./routes/clientRoutes");
+const facultyRoutes = require("./routes/facultyRoutes");
 
 const app = express();
 const PORT = 3000;
 
-// Allow the server to receive JSON requests
+// JSON middleware
 app.use(express.json());
+
+// API routes
+app.use("/v1", clientRoutes);
+app.use("/", facultyRoutes);
+
+// Frontend directories
+app.use("/client", express.static(
+    path.join(__dirname, "../client")
+));
+
+app.use("/faculty", express.static(
+    path.join(__dirname, "../faculty")
+));
 
 // Home endpoint
 app.get("/", (req, res) => {
@@ -14,14 +31,14 @@ app.get("/", (req, res) => {
     });
 });
 
-// Health check endpoint
+// Health check
 app.get("/health", (req, res) => {
-    res.status(200).json({
+    res.json({
         status: "healthy"
     });
 });
 
-// Start the server
+// Start server
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server running on port ${PORT}`);
 });
