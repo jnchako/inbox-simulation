@@ -1,7 +1,11 @@
 const students = [
     {
         studentId: 105,
-        name: "Juan Gaytan"
+        name: "Juan Gaytan",
+        fname: "Juan",
+        lname: "Gaytan",
+        email: "student105@example.com",
+        username: "student105"
     }
 ];
 
@@ -21,6 +25,7 @@ const assignments = [
         simulationId: 12,
         title: "Customer Service – Client Inquiry",
         status: "available",
+        availableDate: "2026-12-05T00:00:00",
         deadline: "2026-12-10T23:59:00"
     }
 ];
