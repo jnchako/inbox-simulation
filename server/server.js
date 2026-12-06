@@ -17,12 +17,13 @@ app.use("/", facultyRoutes);
 
 // Frontend directories
 app.use("/client", express.static(
-    path.join(__dirname, "../client")
+    path.join(__dirname, "../student-client")
 ));
 
 app.use("/faculty", express.static(
-    path.join(__dirname, "../faculty")
+    path.join(__dirname, "../faculty-cms")
 ));
+
 
 // Home endpoint
 app.get("/", (req, res) => {
