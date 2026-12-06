@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty CMS | Simulation Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <div>
+        <h1>Simulation Platform</h1>
+        <p>Faculty CMS</p>
+    </div>
+
+    <div class="faculty-info">
+        <span>Faculty User</span>
+        <span>Professor</span>
+    </div>
+</header>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <a class="active" href="#">Dashboard</a>
+        <a href="#">Simulations</a>
+        <a href="#">Messages</a>
+        <a href="#">Results</a>
+        <a href="#">Students</a>
+        <a href="#">Settings</a>
+        <a href="#">Sign Out</a>
+    </aside>
+
+    <main class="dashboard">
+
+        <section class="dashboard-header">
+            <div>
+                <h2>Faculty Dashboard</h2>
+                <p>Create simulations, manage content, and review student performance.</p>
+            </div>
+
+            <button id="create-simulation" class="primary">
+                + Create Simulation
+            </button>
+        </section>
+<p id="faculty-message"></p>
+        <section class="stats">
+            <div class="stat-card">
+                <strong>3</strong>
+                <span>Total Simulations</span>
+            </div>
+
+            <div class="stat-card">
+                <strong>24</strong>
+                <span>Active Students</span>
+            </div>
+
+            <div class="stat-card">
+                <strong>18</strong>
+                <span>Completed Attempts</span>
+            </div>
+
+            <div class="stat-card">
+                <strong>83%</strong>
+                <span>Average Score</span>
+            </div>
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>Simulations</h2>
+                    <a href="#">View All</a>
+                </div>
+
+                <div class="simulation-row">
+                    <div>
+                        <strong>Customer Service Interaction</strong>
+                        <span>Updated: Dec 2, 2026</span>
+                    </div>
+
+                    <span class="status active-status">Active</span>
+
+                    <button>Edit</button>
+                </div>
+
+                <div class="simulation-row">
+                    <div>
+                        <strong>Conflict Handling</strong>
+                        <span>Updated: Nov 28, 2026</span>
+                    </div>
+
+                    <span class="status active-status">Active</span>
+
+                    <button>Edit</button>
+                </div>
+
+                <div class="simulation-row">
+                    <div>
+                        <strong>Team Communication</strong>
+                        <span>Updated: Nov 20, 2026</span>
+                    </div>
+
+                    <span class="status draft-status">Draft</span>
+
+                    <button>Edit</button>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Quick Actions</h2>
+
+                <button class="action-card">
+                    Create New Simulation
+                </button>
+
+                <button class="action-card">
+                    Edit Existing Simulation
+                </button>
+
+                <button class="action-card">
+                    Review Results
+                </button>
+            </div>
+
+        </section>
+
+        <section class="panel results-panel">
+
+            <div class="panel-header">
+                <h2>Recent Results</h2>
+                <a href="#">View All Results</a>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Simulation</th>
+                        <th>Attempt</th>
+                        <th>Score</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>John Smith</td>
+                        <td>Customer Service Interaction</td>
+                        <td>1</td>
+                        <td>92%</td>
+                        <td><span class="completed">Completed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Emily Johnson</td>
+                        <td>Conflict Handling</td>
+                        <td>2</td>
+                        <td>88%</td>
+                        <td><span class="completed">Completed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Michael Perez</td>
+                        <td>Team Communication</td>
+                        <td>1</td>
+                        <td>76%</td>
+                        <td><span class="completed">Completed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

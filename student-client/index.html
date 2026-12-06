@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Client | Simulation Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div>
+            <h1>Simulation Platform</h1>
+            <p>Student Client</p>
+        </div>
+
+        <div class="student-info">
+            <span>Juan Gaytan</span>
+            <span>Student</span>
+        </div>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <a class="active" href="#">Dashboard</a>
+            <a href="#">Simulations</a>
+            <a href="#">My Results</a>
+            <a href="#">Messages</a>
+            <a href="#">My Profile</a>
+            <a href="#">Sign Out</a>
+        </aside>
+
+        <main class="dashboard">
+
+            <section class="dashboard-header">
+                <div>
+                    <h2>Student Dashboard</h2>
+                    <p>Complete your assigned simulations and track your progress.</p>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <strong>3</strong>
+                        <span>Assigned</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <strong>1</strong>
+                        <span>In Progress</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <strong>2</strong>
+                        <span>Completed</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <strong>83%</strong>
+                        <span>Average Score</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-grid">
+
+                <div class="simulation-list">
+                    <h2>My Simulations</h2>
+
+                    <button class="simulation active">
+                        Customer Service – Client Inquiry
+                        <span>Due: Dec 10, 2026</span>
+                    </button>
+
+                    <button class="simulation">
+                        Conflict Resolution – Team Communication
+                        <span>Due: Dec 12, 2026</span>
+                    </button>
+
+                    <button class="simulation">
+                        Professional Email Communication
+                        <span>Due: Dec 15, 2026</span>
+                    </button>
+                </div>
+
+                <div class="simulation-panel">
+
+                    <div class="simulation-title">
+                        <div>
+                            <h2>Simulation: Customer Service – Client Inquiry</h2>
+                            <p>Attempt: 1 of 3 | Question: 2 of 5</p>
+                        </div>
+
+                        <span class="status">In Progress</span>
+                    </div>
+
+                    <div class="message client-message">
+                        <strong>Client</strong>
+                        <p>
+                            Hi, I placed an order last week and it still hasn't arrived.
+                            Could you please let me know the status of my shipment?
+                        </p>
+                    </div>
+
+                    <h3>Select your response:</h3>
+
+                    <div class="responses">
+
+                        <label>
+                            <input type="radio" name="response" value="1">
+                            I will check the status of your order and confirm the tracking
+                            information in a few minutes.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="response" value="2">
+                            Your order has already been shipped and should arrive today.
+                        </label>
+
+                        <label>
+                            <input type="radio" name="response" value="3">
+                            I don't have that information, but you can contact a different department.
+                        </label>
+
+                    </div>
+
+                    <div class="actions">
+                        <button class="secondary">Previous</button>
+                        <button id="submit-response" class="primary">
+                            Submit Response
+                        </button>
+                    </div>
+
+                    <p id="response-message"></p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
